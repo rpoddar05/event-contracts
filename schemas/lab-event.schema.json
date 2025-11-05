@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LabEvent",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "caseId": { "type": ["integer", "null"] },
+    "patientFirstName": { "type": "string" },
+    "patientLastName": { "type": "string" },
+    "dob": { "type": "string", "format": "date" },
+    "testCode": { "type": "string" },
+    "resultValue": { "type": "string" },
+    "resultStatus": { "type": "string", "enum": ["POSITIVE","NEGATIVE","INDETERMINATE"] },
+    "labName": { "type": "string" }
+  },
+  "required": ["patientFirstName","patientLastName","dob","testCode","resultValue","resultStatus","labName"]
+}
