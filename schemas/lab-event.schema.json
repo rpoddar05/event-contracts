@@ -4,7 +4,7 @@
   "type": "object",
   "additionalProperties": false,
   "properties": {
-    "caseId": { "type": ["integer", "null"] },
+    "caseId": { "type": ["string", "null"], "description": "UUID string when the lab is already matched to a case" },
     "patientFirstName": { "type": "string" },
     "patientLastName": { "type": "string" },
     "dob": { "type": "string", "format": "date" },
